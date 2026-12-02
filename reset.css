@@ -138,7 +138,5 @@ table {
 }
 
 html {
-    /* evita la scrollbar orizzontale causata dai fiori/stelle
-       che ora sporgono volutamente fuori da .hero */
     overflow-x: hidden;
 }

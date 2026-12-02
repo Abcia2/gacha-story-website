@@ -1,17 +1,8 @@
-/* ============================================
-     CHANGELOG
-     stesso design system del sito (vars.css): pannelli con bordo
-     spesso + ombra offset, pill in stile bottone, font "Baloo 2".
-     L'header riusa .legal_header / .legal_header_panel di legal.css.
-     ============================================ */
-
 .cl_layout {
     align-items: flex-start;
     gap: clamp(20px, 3vw, 32px);
     padding-top: clamp(8px, 2vw, 16px);
 }
-
-/* ---------- colonna sinistra: elenco versioni ---------- */
 
 .cl_side {
     position: sticky;
@@ -105,7 +96,6 @@
     padding: 20px;
 }
 
-/* colori per tipo di aggiornamento: basta cambiare queste 4 variabili */
 .cl_entry {
     --c_primary: var(--blue_primary);
     --c_border: var(--blue_border);
@@ -142,7 +132,6 @@
     --c_text: var(--red_text);
 }
 
-/* evidenzia la versione aperta da link diretto */
 .cl_entry.is-target {
     animation: cl_bounce 0.5s ease 0.15s;
 }
@@ -153,7 +142,7 @@
     70% { transform: translateY(2px); }
 }
 
-/* ---------- testata della voce (cliccabile, apre/chiude) ---------- */
+/* ---------- testata della voce ---------- */
 
 .cl_head {
     list-style: none;
@@ -223,7 +212,6 @@
     color: var(--c_border);
 }
 
-/* bottoncino quadrato come il ✕ dei credits */
 .cl_icon_btn {
     appearance: none;
     cursor: pointer;
@@ -268,7 +256,7 @@
     transform: rotate(180deg);
 }
 
-/* ---------- corpo (markdown renderizzato) ---------- */
+/* ---------- corpo ---------- */
 
 .cl_body {
     padding: clamp(18px, 3.5vw, 30px) clamp(18px, 4vw, 34px) clamp(20px, 4vw, 32px);
@@ -296,7 +284,6 @@
     margin: 26px 0 10px;
 }
 
-/* i titoli "#### 🆕 New features" diventano etichette colorate */
 .cl_body h4 {
     --s_primary: var(--blue_primary);
     --s_border: var(--blue_border);
@@ -423,7 +410,6 @@
     align-self: center;
 }
 
-/* toast "Link copied!" */
 .cl_toast {
     position: fixed;
     left: 50%;
@@ -448,7 +434,7 @@
     transform: translate(-50%, 0);
 }
 
-/* ---------- mobile: elenco versioni diventa una riga di chip ---------- */
+/* ---------- mobile ---------- */
 
 @media (max-width: 820px) {
     .cl_layout {

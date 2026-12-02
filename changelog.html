@@ -53,14 +53,6 @@
     <div class="cl_toast" id="cl_toast" role="status" aria-live="polite">Link copied!</div>
 
     <script>
-        /* ============================================
-           CHANGELOG
-           Per aggiungere una versione:
-             1. crea changelog/<versione>.md  (es. changelog/3.1.0.md)
-             2. aggiungi una riga IN CIMA a changelog/versions.json
-           Link diretti: changelog.html#v3.0.1  oppure  changelog.html?v=3.0.1
-                         changelog.html#latest  apre l'ultima versione
-           ============================================ */
         (function () {
             var MANIFEST = 'changelog/versions.json';
             var MD_FOLDER = 'changelog/';
@@ -78,7 +70,7 @@
             var entries = {};   // version -> { el, loaded }
             var latest = null;
 
-            /* ---------- mini parser markdown (nessuna libreria esterna) ---------- */
+            /* ---------- parser markdown ---------- */
 
             function esc(s) {
                 return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -218,7 +210,7 @@
                 }
             }
 
-            /* ---------- caricamento md di una versione (solo quando serve) ---------- */
+            /* ---------- caricamento md di una versione ---------- */
 
             function loadBody(version) {
                 var e = entries[version];

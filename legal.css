@@ -1,9 +1,3 @@
-/* ============================================
-     LEGAL PAGES (Privacy Policy / Terms & Conditions)
-     stesso design system del resto del sito (vars.css):
-     pannelli con bordo spesso + ombra offset, font "Baloo 2".
-     ============================================ */
-
 .legal_header {
     flex-direction: column;
     gap: clamp(14px, 3vw, 20px);

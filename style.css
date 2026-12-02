@@ -663,8 +663,6 @@ section {
     box-shadow: 0 2px 0 var(--purple_shadow);
 }
 
-/* bottone non disponibile (es. App Store): grigio, bordo tratteggiato,
-   piatto (niente ombra) e non premibile */
 .download_btn.download_btn_disabled {
     background: #d6d3dc;
     border: 4px dashed #9a95a6;
@@ -808,7 +806,6 @@ section {
     flex-direction: column;
     gap: clamp(24px, 4vw, 40px);
     padding-bottom: 0;
-    /* il footer si attacca senza stacco */
 }
 
 .news_bg_wrap {
@@ -817,7 +814,6 @@ section {
     overflow: hidden;
     z-index: 0;
 
-    /* sfuma SOLO in alto: in basso resta pieno per fondersi col footer */
     -webkit-mask-image: linear-gradient(to bottom,
             transparent 0%,
             black 15%,
@@ -831,13 +827,9 @@ section {
 .news_bg {
     position: absolute;
     inset: -40px;
-    /* sborda da tutti i lati: nasconde i bordi sfumati dal blur.
-       Il wrapper ha overflow:hidden, quindi l'eccesso viene ritagliato. */
     background-image: url("assets/Backgrounds/Hero_Background.jpg");
     background-size: cover;
     background-position: center bottom;
-    /* ancorata IN BASSO: la fine dell'immagine (l'erba) resta sempre
-       visibile a contatto col footer, invece di essere tagliata via */
     filter: blur(6px) saturate(1.1);
 }
 
@@ -856,7 +848,6 @@ section {
     width: 100%;
     max-width: var(--panel-max-width);
     height: clamp(300px, 42vw, 380px);
-    /* altezza FISSA: il testo scorre dentro */
     background: var(--blue_primary);
     border: clamp(4px, 0.8vw, var(--border_size_med)) solid var(--blue_border);
     border-radius: clamp(20px, 3vw, 40px);
@@ -889,7 +880,6 @@ section {
 .notice_body_scroll {
     flex: 1 1 0%;
     overflow-y: auto;
-    /* SOLO questo blocco scorre, il pannello resta fermo */
     padding-right: 12px;
 
     /* Firefox */
@@ -924,25 +914,21 @@ section {
     color: var(--blue_shadow);
     line-height: 1.5;
     white-space: pre-line;
-    /* rispetta gli a capo del JSON */
 }
 
 .notice_side_con {
     flex: 0 0 clamp(210px, 40%, 300px);
-    /* larghezza fissa e più ampia: immagine e bottone non si muovono */
     height: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    /* immagine + bottone centrati verticalmente nel pannello */
     gap: clamp(8px, 1.5vw, 12px);
 }
 
 .notice_image {
     width: 100%;
     height: clamp(130px, 19vw, 175px);
-    /* altezza fissa */
     object-fit: cover;
     border: 5px solid #fff;
     border-radius: clamp(12px, 2vw, 20px);
@@ -971,7 +957,6 @@ section {
 
 .news_buttons_con .btn {
     flex: 0 0 200px;
-    /* stessa larghezza per tutti (griglia 2x2 su desktop) */
     text-align: center;
     padding-left: 0;
     padding-right: 0;
@@ -989,7 +974,6 @@ section {
         width: 100%;
         height: auto;
         order: -1;
-        /* immagine sopra il testo su mobile */
     }
 
     .notice_text_con {
@@ -999,7 +983,6 @@ section {
 
     .notice_body_scroll {
         max-height: 42vh;
-        /* più spazio di lettura su mobile */
     }
 
     .news_buttons_con {
@@ -1021,7 +1004,6 @@ section {
 
 .footer {
     background: var(--footer_primary_);
-    /* stesso verde in cui finisce l'immagine sopra: nessuno stacco */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1060,7 +1042,6 @@ section {
 @media (max-width: 640px) {
     .footer {
         padding-bottom: 110px;
-        /* spazio per l'overlay Ko-fi che sta in basso */
     }
 }
 
@@ -1076,9 +1057,6 @@ section {
     font-weight: 800;
     font-size: clamp(1rem, 1.9vw, 1.3rem);
     line-height: 1;
-    /* i <button> non ereditano il line-height:1 del body come gli <a>: va forzato
-       qui, altrimenti un .btn su elemento <button> (es. Credits) risulta piu' alto
-       degli altri .btn su <a> a parita' di font/padding */
     padding: clamp(10px, 2vw, 10px) clamp(24px, 4vw, 40px);
     border-radius: 999px;
     transition: transform 0.08s ease;
@@ -1331,8 +1309,6 @@ section {
 }
 
 .credits_divider {
-    /* stesso componente .divider usato nel resto del sito, solo ricolorato
-       in giallo (via currentColor) e con margini piu' stretti per il modale */
     color: var(--yellow_border);
     max-width: none;
     margin: clamp(14px, 3vw, 20px) 0;
